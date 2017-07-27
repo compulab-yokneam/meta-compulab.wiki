@@ -3,8 +3,12 @@
 Supported CompuLab Machines: `cm-fx6-evk, cl-som-imx6ul, cl-som-imx7, cl-som-imx6`
 
 ## How To
+### Prepare Build Machine
+* Make sure that one of supported Linux distributions is in use: [Linux Distributions List](http://www.yoctoproject.org/docs/current/yocto-project-qs/yocto-project-qs.html#the-linux-distro)
 
-[Before The Start](https://github.com/compulab-yokneam/Documentation/blob/master/yocto-build-environmet/README.adoc#before-the-start)
+* Install all required packages: [Packages List](http://www.yoctoproject.org/docs/current/yocto-project-qs/yocto-project-qs.html#packages)
+
+* Refer to [Yocto Project Quick Start](http://www.yoctoproject.org/docs/current/yocto-project-qs/yocto-project-qs.html) for details.
 
 ### Prepare BSP Environment
 #### Select an available NXP branch: `imx-4.1-krogoth/imx-morty`
