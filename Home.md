@@ -1,1 +1,10 @@
 Welcome to the meta-compulab wiki!
+
+# Intro
+The purpose of this Wiki is to show how to use the `meta-compulab` layer in order to get a `CompuLab Evaluation Live Image`
+
+# What Covered
+1. [[Prepare Build Host|00.-Prepare-Build-Machine]]
+2. [[Build Instruction for meta-compulab|01.-meta-compulab]]
+3. [[How To Burn an Live Image|02.-Post-Build-Instructions]]
+4. [[Ho To Install on Internal Media|03.-CompuLab-Deployment-Tool]]
