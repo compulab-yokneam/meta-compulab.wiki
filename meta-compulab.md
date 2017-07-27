@@ -113,5 +113,4 @@ $: bitbake linux-compulab
 $: bitbake u-boot-compulab
 </pre>
 
-
-## https://github.com/compulab-yokneam/Documentation/tree/master/common/post-build#post-build-instructions[Post Build Instructions]
+## [Post Build Instructions](https://github.com/compulab-yokneam/Documentation/tree/master/common/post-build#post-build-instructions)
