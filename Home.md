@@ -8,3 +8,4 @@ The purpose of this Wiki is to show how to use the `meta-compulab` layer in orde
 2. [[Build Instruction for meta-compulab|01.-Build-CompuLab-Images]]
 3. [[How To Burn a Live Image|02.-Post-Build-Instructions]]
 4. [[Ho To Install on Internal Media|03.-CompuLab-Deployment-Tool]]
+5. [[Known Issues|99.-Known-issues]]
