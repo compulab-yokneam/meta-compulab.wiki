@@ -1,6 +1,6 @@
 ---
-platform: {enter the OS name running on device}
-device: {enter your device name here}
+platform: Debian GNU/Linux 8
+device: IOT_GATE-iMX7
 language: c
 ---
 
