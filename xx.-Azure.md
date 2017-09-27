@@ -69,13 +69,12 @@ IOT-GATE-iMX7 comes pre-installed with ready-to-run Debian GNU/Linux 8.
         git clone --recursive https://github.com/Azure/azure-iot-sdk-c.git
 
 -   Edit the following file using any text editor of your choice:
-    {{***Keep the file based on your protocol(s) and remove the rest.***}}
 
-    {{**For AMQP protocol:**}}
+    For AMQP protocol:
 
         azure-iot-sdk-c/iothub_client/samples/iothub_client_sample_amqp/iothub_client_sample_amqp.c
 
-    {{**For HTTPS protocol:**}}
+    For HTTPS protocol:
 
         azure-iot-sdk-c/iothub_client/samples/iothub_client_sample_http/iothub_client_sample_http.c
 
@@ -92,17 +91,16 @@ IOT-GATE-iMX7 comes pre-installed with ready-to-run Debian GNU/Linux 8.
 ## 3.2 Send Device Events to IoT Hub:
 
 -   Run the sample by issuing following command:
-{{***Keep the command set based on your protocol(s) and remove the rest.***}}
 
-    {{**If using AMQP protocol:**}}
+    If using AMQP protocol:
 
         ~/azure-iot-sdk-c/cmake/iotsdk_linux/iothub_client/samples/iothub_client_sample_amqp/iothub_client_sample_amqp
 
-    {{**If using HTTP protocol:**}}
+    If using HTTP protocol:
 
         ~/azure-iot-sdk-c/cmake/iotsdk_linux/iothub_client/samples/iothub_client_sample_http/iothub_client_sample_http
 
-    {{**If using MQTT protocol:**}}
+    If using MQTT protocol:
 
         ~/azure-iot-sdk-c/c/cmake/iotsdk_linux/iothub_client/samples/iothub_client_sample_mqtt/iothub_client_sample_mqtt
 
