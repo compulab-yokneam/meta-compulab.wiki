@@ -46,7 +46,7 @@ You should have the following items ready before beginning the process:
 
 <a name="PrepareDevice"></a>
 # Step 2: Prepare your Device
--   {{Write down the instructions required to setup, configure and connect your device. Please use external links when possible pointing to your own page with device preparation steps.}}
+-   [Setup IOT-GATE-iMX7](http://mediawiki.compulab.com/w/index.php5/IOT-GATE-iMX7:_Getting_Started#Quick_Setup)
 
 <a name="Build"></a>
 # Step 3: Build and Run the sample
