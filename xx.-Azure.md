@@ -46,6 +46,7 @@ You should have the following items ready before beginning the process:
 
 <a name="PrepareDevice"></a>
 # Step 2: Prepare your Device
+IOT-GATE-iMX7 comes pre-installed with ready-to-run Debian GNU/Linux 8.
 -   [IOT-GATE-iMX7 quick setup](http://mediawiki.compulab.com/w/index.php5/IOT-GATE-iMX7:_Getting_Started#Quick_Setup)
 
 <a name="Build"></a>
