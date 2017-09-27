@@ -17,13 +17,6 @@ Run a simple C sample on IOT_GATE-iMX7 device running Debian GNU/Linux 8 (Jessie
 -   [Tips](#tips)
 -   [Next Steps](#NextSteps)
 
-# Instructions for using this template
-
--   Replace the text in {placeholders} with correct values.
--   Delete the lines {{enclosed}} after following the instructions enclosed between them.
--   It is advisable to use external links, wherever possible.
--   Remove this section from final document.
-
 <a name="Introduction"></a>
 # Introduction
 
