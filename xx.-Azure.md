@@ -58,25 +58,11 @@ IOT-GATE-iMX7 comes pre-installed with ready-to-run Debian GNU/Linux 8.
 -   Open a PuTTY session and connect to the device.
 
 -   Install the prerequisite packages for the Microsoft Azure IoT Device SDK for C by issuing the following commands from the command line on your board:
-{{***Keep the command set based on your OS and remove the rest.***}}
-
-    {{**Debian or Ubuntu**}}
 
         sudo apt-get update
 
         sudo apt-get install -y curl libcurl4-openssl-dev uuid-dev uuid g++ make cmake git unzip openjdk-7-jre
 
-    {{**Fedora**}}
-
-        sudo dnf check-update -y
-
-        sudo dnf install libcurl-devel openssl-devel libuuid-devel uuid-devel gcc-c++ make cmake git unzip java-1.7.0-openjdk
-
-    {{**Any Other Linux OS**}}
-
-        Write equivalent commands on the target OS
-
-    {{***If any other software is required, please specify here the command(s) for installing same.***}}
 
 -   Download the Microsoft Azure IoT Device SDK for C to the board by issuing the following command on the board::
 
