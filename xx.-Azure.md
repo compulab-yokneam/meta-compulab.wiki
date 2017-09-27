@@ -4,7 +4,7 @@ device: {enter your device name here}
 language: c
 ---
 
-Run a simple C sample on IOT_GATE-iMX7 device running {enter the OS name running on device}
+Run a simple C sample on IOT_GATE-iMX7 device running Debian GNU/Linux 8 (Jessie)
 ===
 ---
 
