@@ -22,7 +22,7 @@ Run a simple C sample on IOT_GATE-iMX7 device running Debian GNU/Linux 8 (Jessie
 
 **About this document**
 
-This document describes how to connect {enter your device name here} device running {enter the OS name running on device} with Azure IoT SDK. This multi-step process includes:
+This document describes how to connect IOT-GATE-iMX7 device running Debian GNU/Linux 8 with Azure IoT SDK. This multi-step process includes:
 -   Configuring Azure IoT Hub
 -   Registering your IoT device
 -   Build and deploy Azure IoT SDK on device
