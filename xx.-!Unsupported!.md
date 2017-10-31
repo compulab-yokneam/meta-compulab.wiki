@@ -23,7 +23,7 @@ $: repo init -u git://git.freescale.com/imx/fsl-arm-yocto-bsp.git -b ${IMX_BRANC
 $: repo sync
 </pre>
 
-### Clone `meta-compulab` and `meta-compulab-dev` layer:
+### Clone `meta-compulab` and `meta-compulab-dev` layers:
 <pre>
 $: git clone -b devel https://github.com/compulab-yokneam/meta-compulab sources/meta-compulab
 $: git clone -b devel https://github.com/compulab-yokneam/meta-compulab-dev sources/meta-compulab-dev
