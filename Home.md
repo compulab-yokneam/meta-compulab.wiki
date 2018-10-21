@@ -8,4 +8,5 @@ The purpose of this Wiki is to show how to use the `meta-compulab` layer in orde
 2. [[Install on SD card|02.-Install on SD card]]
 3. [[Boot from SD card|03.-Boot from SD card]]
 4. [[How To Install on Internal Media|04.-CompuLab-Deployment-Tool]]
-5. [[Known Issues|99.-Known-issues]]
+5. [[How To Build U-Boot and Kernel in standalone environment|05.-How-to-build-U-Boot-and-Kernel-in-standalone-environment]]
+6. [[Known Issues|99.-Known-issues]]
